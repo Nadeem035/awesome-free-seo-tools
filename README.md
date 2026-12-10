@@ -46,6 +46,7 @@ The first two tools every site should set up. They show how search engines see y
 - [SERP Snippet Preview](https://seopeck.com/tool/serp-preview) **(SEOpeck)**: previews a title and meta description as a Google result and measures their width in pixels, which is how Google truncates them.
 - [SEO Tags Generator](https://seopeck.com/tool/seo-tags-generator) **(SEOpeck)**: generates title, meta description and Open Graph tags.
 - [Twitter Card Generator](https://seopeck.com/tool/twitter-card-generator) **(SEOpeck)**: generates the meta tags for link previews on X.
+- [Meta Tag Preview](https://radarmakers.com/tools/meta-tag-preview) **(RadarMakers)**: checks a page's canonical URL, title, description and robots tags and previews draft search metadata. Free, no account.
 
 ## Structured data
 
