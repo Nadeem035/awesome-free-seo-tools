@@ -128,6 +128,7 @@ The first two tools every site should set up. They show how search engines see y
 
 - [Google Analytics](https://analytics.google.com/): traffic, sources and engagement.
 - [Vaneform](https://vaneform.com/): check monthly visit estimates and traffic sources from Similarweb. Daily limit for new lookups: 3 as a guest or 10 with a free account.
+- [MaxGrowth Free AI Visibility Test](https://maxgrowth.ai/en/research/ai-visibility-test.html): runs five buyer prompts across ChatGPT, Perplexity, Gemini, Qwen, Doubao and DeepSeek to show brand mentions, competitors and cited source URLs (free with no account, up to 2 tests per day).
 
 ## Learning resources
 
