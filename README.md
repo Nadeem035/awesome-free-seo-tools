@@ -82,6 +82,8 @@ The first two tools every site should set up. They show how search engines see y
 - [HTTP Headers Parser](https://seopeck.com/tool/http-headers-parser) **(SEOpeck)**: shows every response header, including caching and security headers.
 - [.htaccess Redirect Generator](https://seopeck.com/tool/htaccess-generator) **(SEOpeck)**: writes Apache redirect rules.
 - [Redirect Desk](https://kit.chcbz.net/redirect-desk/check.html): checks a Shopify redirect CSV for loops, extra hops and conflicting targets before import, without uploading the file.
+- [Redirect Map Checker](https://seogeoranked.com/redirect-map-checker/): checks up to 200 old and new path pairs for duplicate sources, chains and loops before launch, without visiting the URLs.
+- [Route Ledger](https://proofwork-desk.pages.dev/route-ledger/): compares old and new catalogue CSVs by market, page type and ID to find missing destinations and duplicate matches before you write a redirect map.
 - [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference for what each code means.
 
 ## Speed and Core Web Vitals
