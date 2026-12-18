@@ -102,11 +102,13 @@ The first two tools every site should set up. They show how search engines see y
 - [Website Status Checker](https://seopeck.com/tool/website-status-checker) **(SEOpeck)**: is a site down for everyone or just for you.
 - [SPF, DKIM & DMARC Checker](https://seopeck.com/tool/spf-dkim-dmarc-checker) **(SEOpeck)**: checks a domain's email authentication records and explains what is missing.
 - [MxToolbox SuperTool](https://mxtoolbox.com/SuperTool.aspx): DNS, MX, blacklist and email-health lookups in one place.
+- [Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) **(ScrapingRabbit)**: the date a domain was first registered and its age, from the registry's RDAP record (WHOIS where there is no RDAP).
 
 ## Keyword research
 
 - [Google Trends](https://trends.google.com/): relative search interest over time and by region, and rising related queries.
 - [Google Keyword Planner](https://business.google.com/en-all/ad-tools/keyword-planner/): search volume ranges and keyword ideas (free with a Google Ads account; no ad spend needed).
+- [Google Autocomplete Keyword Tool](https://scrapingrabbit.com/free-tools/google-autocomplete) **(ScrapingRabbit)**: the searches Google suggests for the start of a query, with a copy-all button.
 - Google Search Console's Performance report is the best free keyword tool for an existing site: it shows the real queries you already appear for.
 
 ## Backlinks
