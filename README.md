@@ -25,6 +25,8 @@ A curated list of **free** SEO and webmaster tools: things you can use without p
 - [Images](#images)
 - [Analytics](#analytics)
 - [Learning resources](#learning-resources)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Search engine consoles
 
