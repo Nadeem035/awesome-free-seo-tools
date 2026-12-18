@@ -46,6 +46,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Sitewalk for ChatGPT](https://sitewalkseo.com/): technical SEO audit of a site from inside ChatGPT, with problems ranked by what to fix first (5 free audits a month, sign in with an email code).
 - [SEOskop meta tag checker](https://seoskop.ru/proverka-metategov/): inspects page titles, meta descriptions, headings and canonical/robots declarations (Russian interface, rate-limited free checks).
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp): free MIT-licensed MCP server that runs on your own computer; connects an AI assistant to Google Search Console, GA4, Bing Webmaster and IndexNow, crawls sites, and runs AI-readiness and AI-visibility checks.
+- [Web Growth Guard](https://autominhlinh.github.io/web-growth-guard/check/): compares two versions of a page's HTML head in the browser and highlights changes to canonical, hreflang and robots tags, so you can check a page before publishing it.
 
 ## Titles, descriptions and social previews
 
@@ -59,6 +60,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Schema Markup Validator](https://validator.schema.org/): validates any schema.org markup (JSON-LD, Microdata, RDFa), not only the types Google uses.
 - [Schema Markup Generator](https://seopeck.com/tool/schema-markup-generator) **(SEOpeck)**: builds JSON-LD for FAQ, Article, Organization, LocalBusiness and BreadcrumbList from a form.
 - [Event Schema Generator](https://digitalscholar.in/event-schema-generator/): builds Event JSON-LD from a form with the event's name, dates, venue and tickets, with no account needed.
+- [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check): checks Product and Offer structured data against Google and Yandex requirements, and generates product JSON-LD, with no account needed.
 
 ## Crawling, robots.txt and AI crawlers
 
@@ -71,7 +73,7 @@ The first two tools every site should set up. They show how search engines see y
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
 - [WebDecoy for WordPress](https://wordpress.org/plugins/webdecoy/): counts AI crawler requests that reach WordPress, and optionally generates category-based robots.txt rules and llms.txt without an account or API key.
-- [AEO Inspector](https://aeoinspector.com/for-agencies) - checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
+- [AEO Inspector](https://aeoinspector.com/for-agencies): checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
 
 ## Redirects, status codes and headers
 
@@ -103,13 +105,13 @@ The first two tools every site should set up. They show how search engines see y
 - [Website Status Checker](https://seopeck.com/tool/website-status-checker) **(SEOpeck)**: is a site down for everyone or just for you.
 - [SPF, DKIM & DMARC Checker](https://seopeck.com/tool/spf-dkim-dmarc-checker) **(SEOpeck)**: checks a domain's email authentication records and explains what is missing.
 - [MxToolbox SuperTool](https://mxtoolbox.com/SuperTool.aspx): DNS, MX, blacklist and email-health lookups in one place.
-- [Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) **(ScrapingRabbit)**: the date a domain was first registered and its age, from the registry's RDAP record (WHOIS where there is no RDAP).
+- [Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker): the date a domain was first registered and its age, from the registry's RDAP record (WHOIS where there is no RDAP).
 
 ## Keyword research
 
 - [Google Trends](https://trends.google.com/): relative search interest over time and by region, and rising related queries.
 - [Google Keyword Planner](https://business.google.com/en-all/ad-tools/keyword-planner/): search volume ranges and keyword ideas (free with a Google Ads account; no ad spend needed).
-- [Google Autocomplete Keyword Tool](https://scrapingrabbit.com/free-tools/google-autocomplete) **(ScrapingRabbit)**: the searches Google suggests for the start of a query, with a copy-all button.
+- [Google Autocomplete Keyword Tool](https://scrapingrabbit.com/free-tools/google-autocomplete): the searches Google suggests for the start of a query, with a copy-all button.
 - Google Search Console's Performance report is the best free keyword tool for an existing site: it shows the real queries you already appear for.
 
 ## Backlinks
