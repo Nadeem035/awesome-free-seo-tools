@@ -112,6 +112,7 @@ The first two tools every site should set up. They show how search engines see y
 ## Backlinks
 
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools): free backlink and site audit data for sites you can verify you own.
+- [Dofollow Link Checker](https://findly.tools/free-tools/dofollow-link-checker): checks whether a page that links to you (a directory listing, a launch page, an article) gives your site a followed link, from the link's rel, meta robots, X-Robots-Tag, robots.txt and redirects. No sign-up.
 - Google Search Console's Links report lists the sites that link to you most.
 - Bing Webmaster Tools has a free Backlinks report too, and lets you compare your links with other domains.
 
