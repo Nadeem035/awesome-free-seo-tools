@@ -71,6 +71,7 @@ The first two tools every site should set up. They show how search engines see y
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
 - [WebDecoy for WordPress](https://wordpress.org/plugins/webdecoy/): counts AI crawler requests that reach WordPress, and optionally generates category-based robots.txt rules and llms.txt without an account or API key.
+- [AEO Inspector](https://aeoinspector.com/for-agencies) - checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
 
 ## Redirects, status codes and headers
 
