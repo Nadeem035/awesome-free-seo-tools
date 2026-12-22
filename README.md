@@ -79,6 +79,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker): checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot, and says what to fix (no account).
 - [Staila llms.txt Generator](https://staila.app/llms-txt-generator): builds an llms.txt file in the llmstxt.org format from a site's sitemap, page titles and meta descriptions, ready to copy or download (no account).
 - [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker): asks ChatGPT, Gemini and Claude five buyer questions about a site's category and shows whether they name the brand and who they name instead (free, a work email is required).
+- [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and shows which AI crawlers read the site, how many requests they made and how much bandwidth they used.
 
 ## Redirects, status codes and headers
 
