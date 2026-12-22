@@ -40,7 +40,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/overview): built into Chrome DevTools; audits performance, accessibility, best practices and basic SEO.
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/): desktop crawler for finding broken links, redirects, missing titles and duplicate content (free up to 500 URLs).
 - [SERPilot](https://serpilot.com/en): free website analysis tools for technical SEO, page performance, image SEO, multilingual website checks and social media previews.
-- [SEOAudit](https://seoaudit.com.ua/): free, non-invasive scan of a site's SEO and basic security posture, results in about 30 seconds, no signup required.
+- [SEOAudit](https://seoaudit.com.ua/en/scanner): checks one page's titles, headings, canonical, robots.txt, sitemap and structured data, plus security headers, SSL and email DNS records, with a fix for each issue.
 - [On-Page SEO Checker](https://seopeck.com/tool/seo-checker) **(SEOpeck)**: audits one URL's title, meta description, headings, image alt text, links, canonical, robots directives, Open Graph and JSON-LD, with a score and advice per check.
 - [Word Density Counter](https://seopeck.com/tool/word-density-counter) **(SEOpeck)**: shows how often each word appears in a piece of text.
 - [SEOpeck SEO Checker extension](https://chromewebstore.google.com/detail/seopeck-seo-checker-websi/pfnejidgfmndnhdibchdfplfjoohhcip) **(SEOpeck)**: Chrome and Edge extension that audits the page you are on: score and issue list, headings, schema, technologies and robots.txt.
