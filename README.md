@@ -82,6 +82,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Staila llms.txt Generator](https://staila.app/llms-txt-generator): builds an llms.txt file in the llmstxt.org format from a site's sitemap, page titles and meta descriptions, ready to copy or download (no account).
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and shows which AI crawlers read the site, how many requests they made and how much bandwidth they used.
 - [Release Crawl Check](https://crawlmark.firebaseapp.com/check.html): compares a release time with the last crawl dates you enter from Search Console, and shows which pages Google has crawled since.
+- [VladZ.ai SSR & Hydration Checker](https://www.vladz.ai/tools/ssr-hydration-checker): compares raw server HTML against rendered page text to check whether search and AI crawlers can read a JavaScript site, with no sign-up required.
 
 ## Redirects, status codes and headers
 
