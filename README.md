@@ -140,6 +140,7 @@ The first two tools every site should set up. They show how search engines see y
 
 - [Image Compressor](https://seopeck.com/tool/image-compressor) **(SEOpeck)**: compresses images in the browser with a quality slider and a before/after size comparison.
 - [iOnlineTools Image Resizer](https://ionlinetools.com/image-resizer): resizes PNG, JPEG and WebP images to set pixel dimensions in the browser, with no account.
+- [ThumbGlance YouTube Thumbnail Resizer](https://thumbglance.com/youtube-thumbnail-resizer): resizes or crops an image to YouTube video and Shorts thumbnail sizes in the browser, and shows the file size before you download it.
 
 ## Analytics
 
