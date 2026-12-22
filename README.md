@@ -74,12 +74,13 @@ The first two tools every site should set up. They show how search engines see y
 - [llms.txt Checker](https://seopeck.com/tool/llms-txt-checker) **(SEOpeck)**: checks whether a site has an llms.txt file and whether it follows the format.
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
+- [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor): extracts the URLs from an XML sitemap or sitemap index and exports them to CSV.
 - [WebDecoy for WordPress](https://wordpress.org/plugins/webdecoy/): counts AI crawler requests that reach WordPress, and optionally generates category-based robots.txt rules and llms.txt without an account or API key.
 - [AEO Inspector](https://aeoinspector.com/for-agencies): checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
 - [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker): checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot, and says what to fix (no account).
 - [Staila llms.txt Generator](https://staila.app/llms-txt-generator): builds an llms.txt file in the llmstxt.org format from a site's sitemap, page titles and meta descriptions, ready to copy or download (no account).
-- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker): asks ChatGPT, Gemini and Claude five buyer questions about a site's category and shows whether they name the brand and who they name instead (free, a work email is required).
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and shows which AI crawlers read the site, how many requests they made and how much bandwidth they used.
+- [Release Crawl Check](https://crawlmark.firebaseapp.com/check.html): compares a release time with the last crawl dates you enter from Search Console, and shows which pages Google has crawled since.
 
 ## Redirects, status codes and headers
 
@@ -88,10 +89,10 @@ The first two tools every site should set up. They show how search engines see y
 - [HTTP Headers Parser](https://seopeck.com/tool/http-headers-parser) **(SEOpeck)**: shows every response header, including caching and security headers.
 - [.htaccess Redirect Generator](https://seopeck.com/tool/htaccess-generator) **(SEOpeck)**: writes Apache redirect rules.
 - [Redirect Desk](https://kit.chcbz.net/redirect-desk/check.html): checks a Shopify redirect CSV for loops, extra hops and conflicting targets before import, without uploading the file.
+- [301 Receipt](https://boosad96.github.io/shopify-redirect-checker/): compares approved and final Shopify redirect CSVs in the browser and ranks missing or changed redirects by Google Search Console clicks.
 - [Redirect Map Checker](https://seogeoranked.com/redirect-map-checker/): checks up to 200 old and new path pairs for duplicate sources, chains and loops before launch, without visiting the URLs.
 - [Route Ledger](https://proofwork-desk.pages.dev/route-ledger/): compares old and new catalogue CSVs by market, page type and ID to find missing destinations and duplicate matches before you write a redirect map.
-- [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference forwhat each code means.
-- [301 Receipt](https://boosad96.github.io/shopify-redirect-checker/): compares approved and final Shopify redirect CSVs and prioritises changes using Google Search Console clicks. Free, open-source and proessed locally.
+- [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference for what each code means.
 
 ## Speed and Core Web Vitals
 
@@ -138,6 +139,7 @@ The first two tools every site should set up. They show how search engines see y
 ## Images
 
 - [Image Compressor](https://seopeck.com/tool/image-compressor) **(SEOpeck)**: compresses images in the browser with a quality slider and a before/after size comparison.
+- [iOnlineTools Image Resizer](https://ionlinetools.com/image-resizer): resizes PNG, JPEG and WebP images to set pixel dimensions in the browser, with no account.
 
 ## Analytics
 
