@@ -76,6 +76,9 @@ The first two tools every site should set up. They show how search engines see y
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
 - [WebDecoy for WordPress](https://wordpress.org/plugins/webdecoy/): counts AI crawler requests that reach WordPress, and optionally generates category-based robots.txt rules and llms.txt without an account or API key.
 - [AEO Inspector](https://aeoinspector.com/for-agencies): checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
+- [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker): checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot, and says what to fix (no account).
+- [Staila llms.txt Generator](https://staila.app/llms-txt-generator): builds an llms.txt file in the llmstxt.org format from a site's sitemap, page titles and meta descriptions, ready to copy or download (no account).
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker): asks ChatGPT, Gemini and Claude five buyer questions about a site's category and shows whether they name the brand and who they name instead (free, a work email is required).
 
 ## Redirects, status codes and headers
 
