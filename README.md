@@ -83,6 +83,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and shows which AI crawlers read the site, how many requests they made and how much bandwidth they used.
 - [Release Crawl Check](https://crawlmark.firebaseapp.com/check.html): compares a release time with the last crawl dates you enter from Search Console, and shows which pages Google has crawled since.
 - [VladZ.ai SSR & Hydration Checker](https://www.vladz.ai/tools/ssr-hydration-checker): compares raw server HTML against rendered page text to check whether search and AI crawlers can read a JavaScript site, with no sign-up required.
+- [Broadcastwell robots.txt tester](https://app.broadcastwell.com/tools/robots-txt): Reads a site's live robots.txt and shows whether Googlebot and 11 AI and search crawlers may read it, and which rule decides.
 
 ## Redirects, status codes and headers
 
