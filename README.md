@@ -50,6 +50,7 @@ The first two tools every site should set up. They show how search engines see y
 - [SEOskop meta tag checker](https://seoskop.ru/proverka-metategov/): inspects page titles, meta descriptions, headings and canonical/robots declarations (Russian interface, rate-limited free checks).
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp): free MIT-licensed MCP server that runs on your own computer; connects an AI assistant to Google Search Console, GA4, Bing Webmaster and IndexNow, crawls sites, and runs AI-readiness and AI-visibility checks.
 - [Web Growth Guard](https://autominhlinh.github.io/web-growth-guard/check/): compares two versions of a page's HTML head in the browser and highlights changes to canonical, hreflang and robots tags, so you can check a page before publishing it.
+- [launch-audit](https://github.com/yfdcbigb/launch-audit): free MIT-licensed Python CLI (standard library only) that checks one launch or landing page for accidental noindex, robots.txt, sitemap, canonical, Open Graph and X card tags, JSON-LD and product video, with a 0-100 score and a fix for each issue. A browser version with no signup is at https://launchboost-48h.dafen5285.workers.dev/audit.
 
 ## Titles, descriptions and social previews
 
