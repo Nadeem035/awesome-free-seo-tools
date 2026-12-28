@@ -64,6 +64,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Schema Markup Generator](https://seopeck.com/tool/schema-markup-generator) **(SEOpeck)**: builds JSON-LD for FAQ, Article, Organization, LocalBusiness and BreadcrumbList from a form.
 - [Event Schema Generator](https://digitalscholar.in/event-schema-generator/): builds Event JSON-LD from a form with the event's name, dates, venue and tickets, with no account needed.
 - [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check): checks Product and Offer structured data against Google and Yandex requirements, and generates product JSON-LD, with no account needed.
+- [Infinio Tools Schema Markup Generator](https://infiniotools.com/seo/schema-markup-gen): builds Schema.org JSON-LD for articles, products and FAQs from a form in the browser, with no account needed.
 
 ## Crawling, robots.txt and AI crawlers
 
