@@ -97,6 +97,7 @@ The first two tools every site should set up. They show how search engines see y
 - [.htaccess Redirect Generator](https://seopeck.com/tool/htaccess-generator) **(SEOpeck)**: writes Apache redirect rules.
 - [Redirect Desk](https://kit.chcbz.net/redirect-desk/check.html): checks a Shopify redirect CSV for loops, extra hops and conflicting targets before import, without uploading the file.
 - [301 Receipt](https://boosad96.github.io/shopify-redirect-checker/): compares approved and final Shopify redirect CSVs in the browser and ranks missing or changed redirects by Google Search Console clicks.
+- [Shopify redirect map builder](https://quicksummit.net/shopify-redirect-map-builder/): matches old product paths to Shopify handles by SKU in the browser, and exports draft redirects plus a list of products to check by hand (no account).
 - [Redirect Map Checker](https://seogeoranked.com/redirect-map-checker/): checks up to 200 old and new path pairs for duplicate sources, chains and loops before launch, without visiting the URLs.
 - [Route Ledger](https://proofwork-desk.pages.dev/route-ledger/): compares old and new catalogue CSVs by market, page type and ID to find missing destinations and duplicate matches before you write a redirect map.
 - [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference for what each code means.
