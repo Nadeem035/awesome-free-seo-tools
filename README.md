@@ -73,6 +73,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Robots.txt Generator](https://seopeck.com/tool/robotstxt-generator) **(SEOpeck)**: builds a robots.txt with per-crawler rules, crawl delay and a sitemap line.
 - [Robots.txt Tester](https://seopeck.com/tool/robots-txt-tester) **(SEOpeck)**: tests whether robots.txt allows or blocks a URL for Googlebot, Bingbot, GPTBot or any other crawler, and shows which rule decides.
 - [Qilivo Robots.txt Tester](https://qilivo.com/en/web-seo/robots/): tests a URL and crawler name against robots.txt rules you paste in, so you can check a draft before publishing it.
+- [LifeEaseTools Robots.txt Generator](https://lifeeasetools.com/robots-txt-generator/): builds a robots.txt with separate Allow and Disallow rules for any crawler name, multiple paths and multiple sitemaps, to copy or download (no account).
 - [llms.txt Checker](https://seopeck.com/tool/llms-txt-checker) **(SEOpeck)**: checks whether a site has an llms.txt file and whether it follows the format.
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
