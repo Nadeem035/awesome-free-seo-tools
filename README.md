@@ -50,6 +50,7 @@ The first two tools every site should set up. They show how search engines see y
 - [SEOskop meta tag checker](https://seoskop.ru/proverka-metategov/): inspects page titles, meta descriptions, headings and canonical/robots declarations (Russian interface, rate-limited free checks).
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp): free MIT-licensed MCP server that runs on your own computer; connects an AI assistant to Google Search Console, GA4, Bing Webmaster and IndexNow, crawls sites, and runs AI-readiness and AI-visibility checks.
 - [Web Growth Guard](https://autominhlinh.github.io/web-growth-guard/check/): compares two versions of a page's HTML head in the browser and highlights changes to canonical, hreflang and robots tags, so you can check a page before publishing it.
+- [Click Tool Suite Internal Link Finder](https://clicktoolsuite.com/internal-link-finder): scans up to 80 pages from a site's sitemap and lists sentences that mention another page without linking to it, plus pages no other page links to in its text (no account).
 
 ## Titles, descriptions and social previews
 
@@ -149,6 +150,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Image Compressor](https://seopeck.com/tool/image-compressor) **(SEOpeck)**: compresses images in the browser with a quality slider and a before/after size comparison.
 - [iOnlineTools Image Resizer](https://ionlinetools.com/image-resizer): resizes PNG, JPEG and WebP images to set pixel dimensions in the browser, with no account.
 - [ThumbGlance YouTube Thumbnail Resizer](https://thumbglance.com/youtube-thumbnail-resizer): resizes or crops an image to YouTube video and Shorts thumbnail sizes in the browser, and shows the file size before you download it.
+- [Click Tool Suite Image Alt Text Checker](https://clicktoolsuite.com/image-alt-text-checker): lists every image on a page with its alt text, with missing and weak ones first (no account).
 
 ## Analytics
 
