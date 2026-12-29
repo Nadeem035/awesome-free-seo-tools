@@ -95,6 +95,7 @@ The first two tools every site should set up. They show how search engines see y
 - [301 Receipt](https://boosad96.github.io/shopify-redirect-checker/): compares approved and final Shopify redirect CSVs in the browser and ranks missing or changed redirects by Google Search Console clicks.
 - [Redirect Map Checker](https://seogeoranked.com/redirect-map-checker/): checks up to 200 old and new path pairs for duplicate sources, chains and loops before launch, without visiting the URLs.
 - [Route Ledger](https://proofwork-desk.pages.dev/route-ledger/): compares old and new catalogue CSVs by market, page type and ID to find missing destinations and duplicate matches before you write a redirect map.
+- [PageFacet Parked Domain Checker](https://pagefacet.dev/tools/parked-domain-checker): free no-signup check returning DNS records, TLS certificate health, HTTP status, redirect chain, and honest site verdicts (`live`, `moved`, `parked`, `blocked`, `error_page`, `unreachable`).
 - [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference for what each code means.
 
 ## Speed and Core Web Vitals
