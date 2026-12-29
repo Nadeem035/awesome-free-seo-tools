@@ -56,7 +56,7 @@ The first two tools every site should set up. They show how search engines see y
 - [SERP Snippet Preview](https://seopeck.com/tool/serp-preview) **(SEOpeck)**: previews a title and meta description as a Google result and measures their width in pixels, which is how Google truncates them.
 - [SEO Tags Generator](https://seopeck.com/tool/seo-tags-generator) **(SEOpeck)**: generates title, meta description and Open Graph tags.
 - [Twitter Card Generator](https://seopeck.com/tool/twitter-card-generator) **(SEOpeck)**: generates the meta tags for link previews on X.
-- [Saavos Meta Tag Generator](https://saavos.com/tools/meta-tag-generator): reads the title, description, canonical, robots and Open Graph tags on a page, lists what is missing or too long, and writes the corrected HTML (no account).
+- [Saavos Meta Tag Generator](https://saavos.com/tools/meta-tag-generator): loads the title, description, robots, Open Graph and X card tags a page has now, lists what is missing, and writes an edited set to copy (no account).
 
 ## Structured data
 
@@ -81,8 +81,7 @@ The first two tools every site should set up. They show how search engines see y
 - [AEO Inspector](https://aeoinspector.com/for-agencies): checks whether AI crawlers can access a site and what text is visible without JavaScript (one free check per browser per day, up to 10 pages).
 - [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker): checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot, and says what to fix (no account).
 - [Staila llms.txt Generator](https://staila.app/llms-txt-generator): builds an llms.txt file in the llmstxt.org format from a site's sitemap, page titles and meta descriptions, ready to copy or download (no account).
-- [Saavos llms.txt Generator](https://saavos.com/tools/llms-txt-generator): drafts an llms.txt from a homepage's name, description and internal links, grouped into sections you can edit (no account).
-- [Rise Peak llms.txt Generator](https://risepeakdigital.com/tools/llms-txt-generator/): builds an llms.txt in the llmstxt.org format, imports pasted URLs or sitemap snippets, and checks an existing file against 7 spec rules, free with no account.
+- [Rise Peak llms.txt Generator](https://risepeakdigital.com/tools/llms-txt-generator/): builds an llms.txt from pasted URLs or sitemap snippets, and checks an existing file for format problems, line by line (no account).
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and shows which AI crawlers read the site, how many requests they made and how much bandwidth they used.
 - [Release Crawl Check](https://crawlmark.firebaseapp.com/check.html): compares a release time with the last crawl dates you enter from Search Console, and shows which pages Google has crawled since.
 - [VladZ.ai SSR & Hydration Checker](https://www.vladz.ai/tools/ssr-hydration-checker): compares raw server HTML against rendered page text to check whether search and AI crawlers can read a JavaScript site, with no sign-up required.
