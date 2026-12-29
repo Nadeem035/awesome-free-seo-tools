@@ -155,6 +155,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Vaneform](https://vaneform.com/): check monthly visit estimates and traffic sources from Similarweb. Daily limit for new lookups: 3 as a guest or 10 with a free account.
 - [QueryMint](https://querymint.pages.dev/): analyzes Google Search Console CSV/TSV exports in the browser to find keyword cannibalization, striking-distance queries (positions 4-20) and topic clusters, with no upload or sign-up (free up to 2,500 rows).
 - [Search Console CTR calculator](https://quicksummit.net/ctr-device-mix): shows how much of a click-through rate change came from the mix of devices and how much from the rates themselves, with no login.
+- [LifeEaseTools AI Traffic Tracker](https://lifeeasetools.com/ai-traffic-tracker/): reads an analytics CSV export in the browser and shows how many visits came from ChatGPT, Perplexity, Gemini, Claude and Copilot, with each one's share (no account).
 
 ## Learning resources
 
