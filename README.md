@@ -51,6 +51,7 @@ The first two tools every site should set up. They show how search engines see y
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp): free MIT-licensed MCP server that runs on your own computer; connects an AI assistant to Google Search Console, GA4, Bing Webmaster and IndexNow, crawls sites, and runs AI-readiness and AI-visibility checks.
 - [Web Growth Guard](https://autominhlinh.github.io/web-growth-guard/check/): compares two versions of a page's HTML head in the browser and highlights changes to canonical, hreflang and robots tags, so you can check a page before publishing it.
 - [Click Tool Suite Internal Link Finder](https://clicktoolsuite.com/internal-link-finder): scans up to 80 pages from a site's sitemap and lists sentences that mention another page without linking to it, plus pages no other page links to in its text (no account).
+- [SpideyData Free SEO & SERP Tools](https://kieapi.com/tools) — 82 free, no-login SEO, SERP, metadata, CSV, Reddit, and YouTube research utilities.
 
 ## Titles, descriptions and social previews
 
