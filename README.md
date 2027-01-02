@@ -77,6 +77,7 @@ The first two tools every site should set up. They show how search engines see y
 - [LifeEaseTools Robots.txt Generator](https://lifeeasetools.com/robots-txt-generator/): builds a robots.txt with separate Allow and Disallow rules for any crawler name, multiple paths and multiple sitemaps, to copy or download (no account).
 - [llms.txt Checker](https://seopeck.com/tool/llms-txt-checker) **(SEOpeck)**: checks whether a site has an llms.txt file and whether it follows the format.
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
+- [entitysignal-llms-txt-validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator): zero-dependency MIT Python CLI and GitHub Action that validates /llms.txt (including HTML soft-404s), RFC 9309 AI crawler rules in /robots.txt, and non-JS homepage H1, CSR shell, and JSON-LD markup (no account or API key).
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
 - [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor): extracts the URLs from an XML sitemap or sitemap index and exports them to CSV.
 - [WebDecoy for WordPress](https://wordpress.org/plugins/webdecoy/): counts AI crawler requests that reach WordPress, and optionally generates category-based robots.txt rules and llms.txt without an account or API key.
